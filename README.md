@@ -16,6 +16,9 @@ The application supports Russian and English languages.
 - Generation random words
 - Generation random element
 
+## Full app menu
+![Full app menu](https://a.fsdn.com/con/app/proj/random-number-password/screenshots/Full%20app%20menu-ab0fb64a.jpg/max/max/1)
+
 ## Security & VirusTotal Scan
 
 * **VirusTotal Report:** [View Scan Results](https://www.virustotal.com/gui/file/d264b337d756a5e96c9356692d74b22828dc608065a005137755bb09e87f56b9?nocache=1) (`1/66` detections)
