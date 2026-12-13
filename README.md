@@ -18,7 +18,7 @@ The application supports Russian and English languages.
 
 ## Security & VirusTotal Scan
 
-* **VirusTotal Report:** [View Scan Results]([https://virustotal.com](https://www.virustotal.com/gui/file/d264b337d756a5e96c9356692d74b22828dc608065a005137755bb09e87f56b9?nocache=1)) (`1/66` detections)
+* **VirusTotal Report:** [View Scan Results](https://www.virustotal.com/gui/file/d264b337d756a5e96c9356692d74b22828dc608065a005137755bb09e87f56b9?nocache=1) (`1/66` detections)
 * **SHA-256 Checksum:** `d264b337d756a5e96c9356692d74b22828dc608065a005137755bb09e87f56b9`
 
 > **Note on False Positives:** You may notice 1–2 detections from AI-based engines (such as *SecureAge APEX*). This is a common false positive for unsigned installers and packaged executables. All major antivirus vendors (Microsoft Defender, Kaspersky, Bitdefender, ESET, etc.) report the file as completely clean. You can always verify the source code in this repository or build the installer from scratch.
